@@ -5,7 +5,7 @@
 // Formato: código de país + código de área + número, todo junto, sin
 // espacios, sin "+" y sin el "0" ni el "15" delante.
 // Ejemplo Buenos Aires: 5491122334455
-const WHATSAPP_NUMBER = '5492200000000';
+const WHATSAPP_NUMBER = '5491158066566';
 // ====================================================================
 
 (function () {
